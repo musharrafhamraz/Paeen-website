@@ -180,7 +180,7 @@ export default function GetInvolvedPage() {
             </Link>
             <h1 className="text-5xl font-bold text-gray-800 mb-6">Get Involved</h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Join the Paeen Youth Alliance and be part of a movement that's transforming our community. 
+              Join the Paeen Youth Alliance and be part of a movement that&apos;s transforming our community. 
               There are many ways to contribute and make a difference.
             </p>
           </div>
@@ -233,8 +233,8 @@ export default function GetInvolvedPage() {
                   <CheckCircle className="h-16 w-16 text-green-600 mx-auto mb-4" />
                   <h3 className="text-2xl font-bold text-gray-800 mb-2">Application Submitted!</h3>
                   <p className="text-gray-600 mb-6">
-                    Thank you for your interest in joining the Paeen Youth Alliance. We've received your application 
-                    and will review it shortly. You'll hear from us within 3-5 business days.
+                    Thank you for your interest in joining the Paeen Youth Alliance. We&apos;ve received your application 
+                    and will review it shortly. You&apos;ll hear from us within 3-5 business days.
                   </p>
                   <button
                     onClick={() => setSubmitSuccess(false)}
@@ -342,7 +342,7 @@ export default function GetInvolvedPage() {
                         <option value="AB-">AB-</option>
                         <option value="O+">O+</option>
                         <option value="O-">O-</option>
-                        <option value="Don't know">Don't know</option>
+                        <option value="Don&apos;t know">Don&apos;t know</option>
                       </select>
                     </div>
 
@@ -378,7 +378,7 @@ export default function GetInvolvedPage() {
                         onChange={handleInputChange}
                         rows="3"
                         className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent bg-white text-gray-900"
-                        placeholder="Tell us about your interests and how you'd like to contribute"
+                        placeholder="Tell us about your interests and how you&apos;d like to contribute"
                       ></textarea>
                     </div>
 
@@ -447,7 +447,7 @@ export default function GetInvolvedPage() {
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-800 mb-4">Have Questions?</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We'd love to hear from you! Get in touch with us to learn more about how you can get involved.
+              We&apos;d love to hear from you! Get in touch with us to learn more about how you can get involved.
             </p>
           </div>
 

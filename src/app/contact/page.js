@@ -137,7 +137,7 @@ export default function ContactPage() {
             </Link>
             <h1 className="text-5xl font-bold text-gray-800 mb-6">Get in Touch</h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Have questions, ideas, or want to get involved? We'd love to hear from you! 
+              Have questions, ideas, or want to get involved? We&apos;d love to hear from you! 
               Reach out to us through any of the methods below.
             </p>
           </div>
@@ -299,7 +299,7 @@ export default function ContactPage() {
                 </div>
                 <div className="mt-4 p-3 bg-yellow-50 border border-yellow-200 rounded-lg">
                   <p className="text-yellow-800 text-sm">
-                    <strong>Note:</strong> We're closed on major holidays. For urgent matters outside office hours, please email us.
+                    <strong>Note:</strong> We&apos;re closed on major holidays. For urgent matters outside office hours, please email us.
                   </p>
                 </div>
               </div>

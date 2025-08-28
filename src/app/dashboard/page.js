@@ -1127,7 +1127,7 @@ function EditParticipantModal({ participant, onClose, onUpdate }) {
               <option value="AB-">AB-</option>
               <option value="O+">O+</option>
               <option value="O-">O-</option>
-              <option value="Don't know">Don't know</option>
+              <option value="Don&apos;t know">Don&apos;t know</option>
             </select>
           </div>
 

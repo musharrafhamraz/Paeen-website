@@ -198,7 +198,7 @@ export default function Home() {
             </h1>
             
             <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-4xl mx-auto leading-relaxed">
-              Join the Paeen Youth Alliance and be part of a movement that's transforming our community 
+              Join the Paeen Youth Alliance and be part of a movement that&apos;s transforming our community 
               through leadership, innovation, and meaningful action.
             </p>
 
@@ -316,7 +316,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-800 mb-4">Our Impact</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              See how we're making a difference in the Paeen community through our innovative projects and initiatives.
+              See how we&apos;re making a difference in the Paeen community through our innovative projects and initiatives.
             </p>
           </div>
 

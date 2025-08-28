@@ -76,7 +76,7 @@ export default function ProjectsPage() {
             </Link>
             <h1 className="text-5xl font-bold text-gray-800 mb-6">Our Projects & Impact</h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover how we're making a difference in the Paeen community through innovative projects 
+              Discover how we&apos;re making a difference in the Paeen community through innovative projects 
               and initiatives that empower youth and strengthen our community.
             </p>
           </div>

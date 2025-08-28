@@ -87,7 +87,7 @@ export default function BlogPage() {
             <h1 className="text-5xl font-bold text-gray-800 mb-6">Blog & News</h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Stay updated with the latest news, stories, and insights from the Paeen Youth Alliance. 
-              Discover how we're making a difference in our community.
+              Discover how we&apos;re making a difference in our community.
             </p>
           </div>
         </div>

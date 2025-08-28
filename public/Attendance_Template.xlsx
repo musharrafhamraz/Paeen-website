@@ -1,0 +1,15 @@
+# This is a placeholder for the Excel template file
+# The actual Excel file should be placed here with the following columns:
+# - Candidate ID
+# - First Name
+# - Last Name
+# - Age
+# - Gender
+# - Emergency Contact
+# - Emergency Phone
+# - Medical Conditions
+# - Allergies
+# - Dietary Restrictions
+# - Camp Session
+# - Registration Date
+# - Status

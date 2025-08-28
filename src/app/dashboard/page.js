@@ -39,6 +39,7 @@ import {
 import { exportToExcel } from '../../lib/excelExport';
 import { campVenues, classOptions } from '../../lib/models';
 import Link from 'next/link';
+import FirebaseDebug from '../../components/FirebaseDebug';
 
 export default function DashboardPage() {
   const { user, logout } = useAuth();
@@ -422,6 +423,11 @@ export default function DashboardPage() {
               </div>
             </div>
           </div>
+        </div>
+
+        {/* Firebase Debug Component */}
+        <div className="mb-8">
+          <FirebaseDebug />
         </div>
 
         {/* Tab Navigation */}
